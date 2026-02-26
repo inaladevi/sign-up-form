@@ -1,0 +1,220 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  --bg-main: #f9f9f9;
+  --bg-paper: #f3ead3;
+  --text-main: #2e2e2e;
+  --text-muted: #6b6b6b;
+
+  --accent-primary: #5b6a4a;   
+  --accent-dark: #3a3a2e;      
+
+  --border-light: #E5E7EB;
+  --border-focus: #6b85d6;
+  --border-error: #b23b3b;
+}
+
+body {
+    height: 100vh;
+    font-family: 'Libre Franklin', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    overflow: hidden;
+}
+
+.page {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.image-section {
+    width: 45%;
+    background-image: url(main-img.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(36, 28, 18, 0.65);
+    padding: 1.5rem 0;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    top: 30%;
+    width: 100%;
+    color: #f9f9f9;
+}
+
+.form-section {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.form-pair {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.25rem;
+    gap: 0.4rem;
+    width: 100%;
+
+}
+
+.signup-form {
+    padding: 2rem 4rem; 
+    flex-grow: 1;    
+}
+
+.form-actions {
+    margin-top: 2rem;
+}
+
+button {
+    padding: 0.75rem 1.5rem;
+}
+
+.form-row label {
+  font-size: 0.95rem;
+  font-weight: 340;
+  color: #333;
+}
+
+.form-row label strong {
+  font-weight: 600;
+}
+
+.logo-image {
+    width: 80px;
+    height: auto;
+    display: block;
+}
+
+.logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin: 0;
+    letter-spacing: 0.15em;
+    line-height: 1;
+    color: rgba(245, 242, 238, 0.9);
+}
+
+.form-header {
+    background-color: var(--bg-paper);
+    padding: 2rem 4rem;
+    margin: 0; 
+    border-radius: 0;
+}
+
+.form-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.form-header p {
+    font-family: 'Source Serif 4', serif;
+    color: var(--text-muted);
+    max-width: 42ch;
+    font-weight: 320;
+}
+
+label {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1em;
+    font-weight: 500;
+    color: var(--accent-dark);
+    letter-spacing: 0.02em;
+}
+
+input {
+    padding: 0.6rem;
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+input:invalid {
+  border-color: var(--border-light);
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid var(--border-focus);
+    box-shadow: 0 0 0 3px rgba(107, 133, 214, 0.2);
+}
+
+input:not(:placeholder-shown):invalid {
+    border-color: var(--border-error) !important;
+    background-color: rgba(178, 59, 59, 0.02); 
+}
+
+button {
+    background-color: var(--accent-primary);
+    color: #f7f6f2;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.9rem 2.2rem;
+    letter-spacing: 0.06em;
+    transition: 
+        background-color 0.2s ease,
+        transform 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+button:hover {
+    background-color: #4f5c40;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    transform: translateY(-1px);
+}
+
+.form-footer a {
+    color: var(--accent-primary);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.form-footer {
+    font-family: 'Source Serif 4', serif;
+    color: var(--accent-dark);
+    background-color: #f1f1f1;
+    padding: 1.5rem 4rem;
+    margin: 0;
+    border-radius: 0;
+    text-align: left;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}
+
+.form-pair {
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+.form-pair:hover {
+  background-color: rgba(95, 111, 82, 0.04);
+}

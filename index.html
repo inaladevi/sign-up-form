@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>🪶Book Club Sign-Up</title>
+</head>
+<body>
+
+    <main class="page">
+        
+        <section class="image-section">
+            <div class="overlay">
+                <img src="image.webp" alt="Book Club logo" class="logo-image">
+                <h1 class="logo-text">BOOK CLUB</h1>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <header class="form-header">
+                <h2>Join the club</h2>
+                <p>Sign up to read, discuss, and grow with us.</p>
+            </header>
+
+            <form class="signup-form" novalidate>
+
+                <div class="form-pair">
+                <div class="form-row">
+                    <label for="first-name">What is your <strong>First name?</strong></label>
+                    <input type="text" id="first-name" name="first-name" placeholder=" " required>
+                </div>
+
+                <div class="form-row">
+                    <label for="last-name">And.. <strong>Last name?</strong></label>
+                    <input type="text" id="last-name" name="last-name" placeholder=" " required>
+                </div>
+                </div>
+
+                <div class="form-pair">
+                <div class="form-row">
+                    <label for="email">Can we have your <strong>Email?</strong></label>
+                    <input type="email" id="email" name="email" placeholder=" " required>
+                </div>
+
+                <div class="form-row">
+                    <label for="phone-number">How about your <strong>Phone number?</strong></label>
+                    <input type="tel" id="phone-number" name="phone-number" placeholder=" " required>
+                </div>
+                </div>
+
+                <div class="form-pair">
+                <div class="form-row">
+                    <label for="password">Choose a secure <strong>Password</strong></label>
+                    <input type="password" id="password" name="password" placeholder=" " required>
+                </div>
+
+                <div class="form-row">
+                    <label for="confirm-password">To be sure <strong>Confirm Password</strong></label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder=" " required>
+                </div>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit">Create your Account</button>
+                </div>
+
+            </form>
+
+            <footer class="form-footer">
+                <p>Already a member? <a href="#">Log in</a></p>
+            </footer>
+
+        </section>
+    </main>
+</body>
+</html>
